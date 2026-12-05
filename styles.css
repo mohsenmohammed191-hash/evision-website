@@ -211,3 +211,6 @@ input[type=range]{padding:0;accent-color:var(--orange);background:none;border:0}
   *,*::before,*::after{animation:none!important;transition:none!important}
   [data-reveal],.intro{opacity:1!important;transform:none!important}
 }
+
+.step .price{font-size:1.7rem;font-weight:700;color:var(--orange);margin-bottom:.5rem}
+.step .price small{font-size:.9rem;color:var(--sand)}
