@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>E-VISION Interior Designs | تصميم داخلي أونلاين في مصر والخليج</title>
+  <meta name="description" content="E-VISION للتصميم الداخلي: تصميم ثلاثي الأبعاد لكل الغرف، أونلاين في مصر ودول الخليج. احسب تكلفة تصميمك واطلب استشارة." />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__logo"><img src="assets/logo.png" alt="E-VISION Interior Designs" /></a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#portfolio">أعمالنا</a>
+        <a href="#services">خدماتنا</a>
+        <a href="#calculator">احسب التكلفة</a>
+        <a href="#contact" class="btn btn--sm">اطلب تصميمك</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="القائمة">☰</button>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero__media" id="heroMedia" aria-hidden="true"></div>
+    <div class="ripples" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="container hero__inner">
+      <span class="pill intro" style="--d:.1s" id="offerPill">عرض لفترة محدودة</span>
+      <h1 class="intro" style="--d:.25s">صمّم بيتك بالكامل</h1>
+      <p class="hero__sub intro" style="--d:.4s">تصميم داخلي متكامل وثلاثي الأبعاد لكل الغرف — أونلاين في مصر ودول الخليج</p>
+      <div class="hero__price intro" style="--d:.55s" id="heroPrice">
+        <span class="old"><s>50,000</s> بدلاً من</span>
+        <span class="new">30,000 <small>جنيه</small></span>
+        <span class="note">حتى 300 متر مربع</span>
+      </div>
+      <div class="hero__cta intro" style="--d:.7s">
+        <a href="#calculator" class="btn">احسب تكلفة تصميمك</a>
+        <a href="#portfolio" class="btn btn--ghost">شوف أعمالنا</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Portfolio ===== -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <h2 data-reveal class="section__title">أعمالنا</h2>
+      <div class="filters" id="filters">
+        <button class="filter is-active" data-filter="all">الكل</button>
+        <button class="filter" data-filter="residential">سكني</button>
+        <button class="filter" data-filter="commercial">تجاري وفندقي</button>
+      </div>
+      <div class="grid" id="portfolioGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section class="section section--alt" id="services">
+    <div class="container">
+      <h2 data-reveal class="section__title">إزاي بنشتغل</h2>
+      <div class="steps">
+        <div class="step" data-reveal style="--d:0.00s"><span class="step__icon">1</span><h3>تبعتلنا المخطط</h3><p>مخطط الشقة أو الفيلا وصور المكان وذوقك اللي بتحبه.</p></div>
+        <div class="step" data-reveal style="--d:0.12s"><span class="step__icon">2</span><h3>توزيع وفكرة</h3><p>بنجهز توزيع الأثاث وبوردة الخامات والألوان ونتفق عليها.</p></div>
+        <div class="step" data-reveal style="--d:0.24s"><span class="step__icon">3</span><h3>تصميم 3D</h3><p>رندرات واقعية لكل الغرف من أكتر من زاوية.</p></div>
+        <div class="step" data-reveal style="--d:0.36s"><span class="step__icon">4</span><h3>تعديلات وتسليم</h3><p>تعديلات لحد ما توصل للشكل اللي يرضيك، وتسليم أونلاين.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Calculator ===== -->
+  <section class="section section--ripple" id="calculator">
+    <div class="ripples ripples--side" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="container calc">
+      <div class="calc__form" data-reveal>
+        <h2 data-reveal class="section__title section__title--start">احسب تكلفة التصميم</h2>
+        <p class="muted">سعر تقريبي للتصميم الداخلي ثلاثي الأبعاد. السعر النهائي بيتحدد بعد مراجعة المخطط.</p>
+
+        <label class="field">
+          <span>البلد</span>
+          <select id="calcCountry"></select>
+        </label>
+
+        <label class="field">
+          <span>المساحة (متر مربع): <b id="areaOut">150</b></span>
+          <input type="range" id="calcArea" min="30" max="1000" step="10" value="150" />
+          <input type="number" id="calcAreaNum" min="30" max="5000" value="150" class="field__num" />
+        </label>
+      </div>
+
+      <div class="calc__result" data-reveal style="--d:.15s">
+        <span class="muted">التكلفة التقريبية</span>
+        <div class="calc__old" id="calcOld"></div>
+        <div class="calc__price" id="calcPrice">—</div>
+        <div class="calc__badge" id="calcBadge"></div>
+        <div class="calc__rate muted" id="calcRate"></div>
+        <a href="#contact" class="btn" id="calcCta">ابدأ مشروعك بالسعر ده</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact / Lead form ===== -->
+  <section class="section section--alt" id="contact">
+    <div class="container contact">
+      <div>
+        <h2 data-reveal class="section__title section__title--start">اطلب تصميمك</h2>
+        <p class="muted">سيب بياناتك وهنكلمك خلال 24 ساعة.</p>
+        <ul class="contact__list">
+          <li>متاح أونلاين في مصر ودول الخليج</li>
+          <li>تصميم ثلاثي الأبعاد لكل الغرف</li>
+          <li><a id="igLink" target="_blank" rel="noopener" dir="ltr">@evisiondesign.studio</a></li>
+        </ul>
+      </div>
+
+      <form class="form" id="leadForm" novalidate data-reveal style="--d:.15s">
+        <div class="form__row">
+          <label class="field"><span>الاسم *</span><input name="name" required /></label>
+          <label class="field"><span>رقم الموبايل / واتساب *</span><input name="phone" type="tel" required dir="ltr" placeholder="+20 / +966" /></label>
+        </div>
+        <div class="form__row">
+          <label class="field"><span>البلد</span><select name="country" id="formCountry"></select></label>
+          <label class="field"><span>المدينة</span><input name="city" /></label>
+        </div>
+        <div class="form__row">
+          <label class="field"><span>نوع الوحدة</span>
+            <select name="unitType">
+              <option>شقة</option><option>فيلا</option><option>تاون هاوس / دوبلكس</option>
+              <option>مكتب / تجاري</option><option>فندق / مطعم</option><option>أخرى</option>
+            </select>
+          </label>
+          <label class="field"><span>المساحة (م²)</span><input name="area" type="number" min="1" id="formArea" /></label>
+        </div>
+        <label class="field"><span>تفاصيل إضافية</span><textarea name="message" rows="3" placeholder="عدد الغرف، الستايل اللي بتحبه، موعد التنفيذ..."></textarea></label>
+        <input type="hidden" name="estimate" id="formEstimate" />
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" />
+        <button class="btn btn--block" type="submit" id="submitBtn">ابعت الطلب</button>
+        <p class="form__msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <img src="assets/logo.png" alt="E-VISION" />
+      <p>© <span id="year"></span> E-VISION Interior Designs</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="واتساب">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.5.7 4.8 2 6.8L3 29l6.8-2.2c1.9 1 4 1.6 6.2 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.1c-2 0-3.9-.6-5.6-1.6l-.4-.2-4 1.3 1.3-3.9-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.7S21.9 26.1 16 26.1zm5.9-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+  </a>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
