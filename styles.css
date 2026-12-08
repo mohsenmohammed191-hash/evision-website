@@ -214,3 +214,20 @@ input[type=range]{padding:0;accent-color:var(--orange);background:none;border:0}
 
 .step .price{font-size:1.7rem;font-weight:700;color:var(--orange);margin-bottom:.5rem}
 .step .price small{font-size:.9rem;color:var(--sand)}
+
+/* portfolio: project cards + gallery lightbox */
+.card__count{position:absolute;top:.9rem;inset-inline-start:.9rem;z-index:2;background:rgba(20,18,20,.72);color:var(--cream);border:1px solid var(--line);padding:.15rem .75rem;border-radius:999px;font-size:.8rem;line-height:1.5}
+.lightbox img{max-height:80vh}
+.lightbox .lb__close{z-index:3}
+.lightbox .lb__nav{top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;background:rgba(53,49,53,.78);border:1px solid var(--line);display:grid;place-items:center;font-size:1.9rem;line-height:1;z-index:3;transition:.2s}
+.lightbox .lb__nav:hover{background:var(--orange);color:#1f1d1f}
+.lightbox .lb__prev{right:1rem;left:auto}
+.lightbox .lb__next{left:1rem}
+.lb__bar{display:flex;gap:1.2rem;align-items:center;justify-content:center;margin-top:1rem;color:var(--sand);font-size:.95rem}
+.lb__bar .lb__title{color:var(--cream);font-weight:700}
+.lb__bar .lb__counter{color:var(--orange);font-weight:700;direction:ltr}
+@media (max-width:560px){
+  .lightbox .lb__nav{width:44px;height:44px;font-size:1.6rem}
+  .lightbox .lb__prev{right:.4rem}
+  .lightbox .lb__next{left:.4rem}
+}
