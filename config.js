@@ -34,25 +34,22 @@ window.EVISION_CONFIG = {
     oldPrice: 50000    // السعر قبل العرض
   },
 
-  // معرض الأعمال: حط الصور في assets/portfolio/ واكتب اسم الملف هنا
-  // سيب image فاضية لحد ما تضيف الصورة (هيظهر مكانها كارت مؤقت)
-  portfolio: [
-    { title: "ريسبشن فيلا",        location: "الرياض",   category: "residential", image: "majlis.jpg" },
-    { title: "واجهة فندق Royal Hotel", location: "فندقي", category: "commercial",  image: "royal-exterior.jpg" },
-    { title: "ريسبشن فندق Royal Hotel", location: "فندقي", category: "commercial",  image: "royal-reception.jpg" },
-    { title: "لوبي فندق Royal Hotel",  location: "فندقي", category: "commercial",  image: "royal-lobby.jpg" },
-    { title: "جناح فندق Royal Hotel",  location: "فندقي", category: "commercial",  image: "royal-room.jpg" },
-    { title: "لاندسكيب فيلا — مسبح",   location: "سكني",  category: "residential", image: "landscape-pool.jpg" },
-    { title: "لاندسكيب — جلسة خارجية", location: "سكني",  category: "residential", image: "landscape-pergola.jpg" },
-    { title: "لاندسكيب — حائط مائي",   location: "سكني",  category: "residential", image: "landscape-water.jpg" },
-    { title: "مجلس نساء",          location: "الرياض",   category: "residential", image: "women.jpg" },
-    { title: "غرفة طعام",          location: "الرياض",   category: "residential", image: "dining.jpg" },
-    { title: "غرفة نوم رئيسية",     location: "القاهرة",  category: "residential", image: "master-bed.jpg" },
-    { title: "حمام رئيسي",         location: "الرياض",   category: "residential", image: "master-bath.jpg" },
-    { title: "غرفة ملابس",         location: "الرياض",   category: "residential", image: "dressing.jpg" },
-    { title: "غرفة بنات",          location: "الرياض",   category: "residential", image: "girl.jpg" },
-    { title: "مطبخ مفتوح",          location: "الشيخ زايد", category: "residential", image: "open-kitchen.jpg" },
-    { title: "غرفة فندقية توين",    location: "السعودية", category: "commercial",  image: "twin-room.jpg" },
-    { title: "ليفينج تاون هاوس",    location: "التجمع",   category: "residential", image: "living.jpg" }
+  // معرض الأعمال: كل مشروع فولدر في assets/portfolio/<slug>/ وصوره مرقمة 01.jpg, 02.jpg, ...
+  // cover = أول صورة في images، والضغط على الكارت بيفتح معرض المشروع كامل
+  projects: [
+    { slug: "majlis-men",   title: "مجلس الرجال",        location: "فيلا القادسية — الرياض", category: "residential", cover: "01.jpg", images: ["01.jpg", "02.jpg", "03.jpg", "04.jpg"] },
+    { slug: "majlis-women", title: "مجلس النساء",        location: "فيلا القادسية — الرياض", category: "residential", cover: "01.jpg", images: ["01.jpg", "02.jpg", "03.jpg"] },
+    { slug: "living",       title: "غرفة المعيشة",       location: "فيلا القادسية — الرياض", category: "residential", cover: "01.jpg", images: ["01.jpg", "02.jpg", "03.jpg", "04.jpg", "05.jpg"] },
+    { slug: "dining",       title: "غرفة الطعام",        location: "فيلا القادسية — الرياض", category: "residential", cover: "01.jpg", images: ["01.jpg", "02.jpg"] },
+    { slug: "lobby",        title: "اللوبي والسلّم",     location: "فيلا القادسية — الرياض", category: "residential", cover: "01.jpg", images: ["01.jpg", "02.jpg"] },
+    { slug: "master-bed",   title: "غرفة النوم الرئيسية", location: "فيلا القادسية — الرياض", category: "residential", cover: "01.jpg", images: ["01.jpg", "02.jpg", "03.jpg", "04.jpg"] },
+    { slug: "master-bath",  title: "الحمام الرئيسي",     location: "فيلا القادسية — الرياض", category: "residential", cover: "01.jpg", images: ["01.jpg", "02.jpg", "03.jpg"] },
+    { slug: "dressing",     title: "غرفة الملابس",       location: "فيلا القادسية — الرياض", category: "residential", cover: "01.jpg", images: ["01.jpg", "02.jpg"] },
+    { slug: "girl-bed",     title: "غرفة البنات",        location: "فيلا القادسية — الرياض", category: "residential", cover: "01.jpg", images: ["01.jpg", "02.jpg", "03.jpg"] },
+    { slug: "girl-bath",    title: "حمام البنات",        location: "فيلا القادسية — الرياض", category: "residential", cover: "01.jpg", images: ["01.jpg", "02.jpg", "03.jpg"] },
+    { slug: "guest-bath",   title: "حمام الضيوف",        location: "فيلا القادسية — الرياض", category: "residential", cover: "01.jpg", images: ["01.jpg", "02.jpg"] },
+    { slug: "roof",         title: "الروف",              location: "فيلا القادسية — الرياض", category: "residential", cover: "01.jpg", images: ["01.jpg", "02.jpg", "03.jpg", "04.jpg"] },
+    { slug: "royal-hotel",  title: "فندق رويال",         location: "مشروع فندقي",             category: "commercial",  cover: "01.jpg", images: ["01.jpg", "02.jpg", "03.jpg", "04.jpg", "05.jpg", "06.jpg", "07.jpg", "08.jpg", "09.jpg", "10.jpg", "11.jpg", "12.jpg", "13.jpg"] },
+    { slug: "landscape",    title: "الملاذ الخارجي",     location: "لاندسكيب فيلا",           category: "residential", cover: "01.jpg", images: ["01.jpg", "02.jpg", "03.jpg", "04.jpg", "05.jpg", "06.jpg"] }
   ]
 };
