@@ -64,6 +64,24 @@
       `<span class="note">حتى ${C.offer.maxArea} متر مربع — ${C.pricing[C.offer.country].label}</span>`;
   }
 
+  /* hero offer cards: Egypt + UAE side by side */
+  (function offerCards() {
+    const box = $("#heroOffers");
+    if (!box) return;
+    const card = (title, o, cur) =>
+      `<div class="offer-card">` +
+      `<h3>${title}</h3>` +
+      `<div class="offer-card__old"><s>${fmt(o.oldPrice)}</s> بدلاً من</div>` +
+      `<div class="offer-card__new">${fmt(o.price)} <small>${cur}</small></div>` +
+      `<div class="offer-card__note">حتى ${o.maxArea} متر مربع</div>` +
+      `</div>`;
+    let html = "";
+    if (C.offer.active) html += card("عرض مصر", C.offer, C.pricing[C.offer.country].currency);
+    if (C.offerUAE && C.offerUAE.active) html += card("عرض الإمارات", C.offerUAE, C.offerUAE.currency);
+    box.innerHTML = html;
+    if (!html) box.style.display = "none";
+  })();
+
   /* ---------- portfolio: projects + gallery lightbox ---------- */
   const grid = $("#portfolioGrid");
   function renderPortfolio(filter) {
