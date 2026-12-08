@@ -51,7 +51,6 @@ window.EVISION_CONFIG = {
     { title: "حمام رئيسي",         location: "الرياض",   category: "residential", image: "master-bath.jpg" },
     { title: "غرفة ملابس",         location: "الرياض",   category: "residential", image: "dressing.jpg" },
     { title: "غرفة بنات",          location: "الرياض",   category: "residential", image: "girl.jpg" },
-    { title: "لوبي فندق",           location: "السعودية", category: "commercial",  image: "hotel-lobby.jpg" },
     { title: "مطبخ مفتوح",          location: "الشيخ زايد", category: "residential", image: "open-kitchen.jpg" },
     { title: "غرفة فندقية توين",    location: "السعودية", category: "commercial",  image: "twin-room.jpg" },
     { title: "ليفينج تاون هاوس",    location: "التجمع",   category: "residential", image: "living.jpg" }
