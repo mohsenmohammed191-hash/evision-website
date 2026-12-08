@@ -64,11 +64,11 @@
       `<span class="note">حتى ${C.offer.maxArea} متر مربع — ${C.pricing[C.offer.country].label}</span>`;
   }
 
-  /* ---------- portfolio ---------- */
+  /* ---------- portfolio: projects + gallery lightbox ---------- */
   const grid = $("#portfolioGrid");
   function renderPortfolio(filter) {
     grid.innerHTML = "";
-    C.portfolio
+    C.projects
       .filter((p) => filter === "all" || p.category === filter)
       .forEach((p) => {
         const card = document.createElement("div");
@@ -76,11 +76,10 @@
         card.setAttribute("data-reveal", "");
         card.style.setProperty("--d", (grid.children.length % 3) * 0.12 + "s");
         card.innerHTML =
-          (p.image
-            ? `<img src="assets/portfolio/${p.image}" alt="${p.title}" loading="lazy" />`
-            : `<div class="card__ph">صورة المشروع هنا</div>`) +
+          `<img src="assets/portfolio/${p.slug}/${p.cover}" alt="${p.title}" loading="lazy" />` +
+          `<span class="card__count">${p.images.length} صورة</span>` +
           `<div class="card__info"><h3>${p.title}</h3><p>${p.location}</p></div>`;
-        if (p.image) card.addEventListener("click", () => openLightbox("assets/portfolio/" + p.image, p.title));
+        card.addEventListener("click", () => openGallery(p, 0));
         grid.appendChild(card);
         observeReveal(card);
       });
@@ -96,14 +95,45 @@
 
   const lb = document.createElement("div");
   lb.className = "lightbox";
-  lb.innerHTML = '<button aria-label="إغلاق">×</button><img alt="" />';
+  lb.innerHTML =
+    '<button class="lb__close" aria-label="إغلاق">×</button>' +
+    '<button class="lb__nav lb__prev" aria-label="السابق">›</button>' +
+    '<img alt="" />' +
+    '<button class="lb__nav lb__next" aria-label="التالي">‹</button>' +
+    '<div class="lb__bar"><span class="lb__title"></span><span class="lb__counter"></span></div>';
   document.body.appendChild(lb);
-  lb.addEventListener("click", (e) => { if (e.target !== lb.querySelector("img")) lb.classList.remove("is-open"); });
-  function openLightbox(src, alt) {
-    lb.querySelector("img").src = src;
-    lb.querySelector("img").alt = alt;
+  const lbImg = lb.querySelector("img");
+  let gallery = null, gIndex = 0;
+  function showSlide() {
+    lbImg.src = `assets/portfolio/${gallery.slug}/${gallery.images[gIndex]}`;
+    lbImg.alt = gallery.title;
+    lb.querySelector(".lb__title").textContent = gallery.title;
+    lb.querySelector(".lb__counter").textContent = (gIndex + 1) + " / " + gallery.images.length;
+    const multi = gallery.images.length > 1;
+    lb.querySelector(".lb__prev").style.display = multi ? "" : "none";
+    lb.querySelector(".lb__next").style.display = multi ? "" : "none";
+  }
+  function step(d) {
+    if (!gallery) return;
+    gIndex = (gIndex + d + gallery.images.length) % gallery.images.length;
+    showSlide();
+  }
+  function openGallery(project, index) {
+    gallery = project; gIndex = index || 0;
+    showSlide();
     lb.classList.add("is-open");
   }
+  function closeGallery() { lb.classList.remove("is-open"); gallery = null; }
+  lb.querySelector(".lb__close").addEventListener("click", closeGallery);
+  lb.querySelector(".lb__prev").addEventListener("click", () => step(-1));
+  lb.querySelector(".lb__next").addEventListener("click", () => step(1));
+  lb.addEventListener("click", (e) => { if (e.target === lb) closeGallery(); });
+  document.addEventListener("keydown", (e) => {
+    if (!lb.classList.contains("is-open")) return;
+    if (e.key === "Escape") closeGallery();
+    else if (e.key === "ArrowLeft") step(1);
+    else if (e.key === "ArrowRight") step(-1);
+  });
 
   /* ---------- calculator ---------- */
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
