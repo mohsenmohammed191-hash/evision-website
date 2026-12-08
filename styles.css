@@ -231,3 +231,16 @@ input[type=range]{padding:0;accent-color:var(--orange);background:none;border:0}
   .lightbox .lb__prev{right:.4rem}
   .lightbox .lb__next{left:.4rem}
 }
+
+/* hero offer cards: Egypt + UAE */
+.hero__offers{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin:0 auto 2rem;max-width:720px}
+.offer-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 2rem;min-width:250px;flex:1 1 250px;max-width:340px;text-align:center}
+.offer-card h3{color:var(--sand);font-size:1.05rem;margin-bottom:.5rem}
+.offer-card__old{color:var(--muted);font-size:1rem}
+.offer-card__old s{text-decoration-color:var(--orange);text-decoration-thickness:2px}
+.offer-card__new{color:var(--orange);font-weight:700;font-size:2.4rem;line-height:1.2}
+.offer-card__new small{font-size:.4em;color:var(--cream)}
+.offer-card__note{color:var(--sand);font-size:.9rem;margin-top:.4rem}
+@media (max-width:560px){
+  .offer-card{min-width:0;flex-basis:100%;max-width:none}
+}
