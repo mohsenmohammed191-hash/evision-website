@@ -34,6 +34,15 @@ window.EVISION_CONFIG = {
     oldPrice: 50000    // السعر قبل العرض
   },
 
+  // عرض الإمارات (لفترة محدودة)
+  offerUAE: {
+    active: true,
+    price: 4500,
+    oldPrice: 6000,
+    currency: "درهم",
+    maxArea: 300
+  },
+
   // معرض الأعمال: كل مشروع فولدر في assets/portfolio/<slug>/ وصوره مرقمة 01.jpg, 02.jpg, ...
   // cover = أول صورة في images، والضغط على الكارت بيفتح معرض المشروع كامل
   projects: [
