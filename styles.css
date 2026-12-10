@@ -172,8 +172,8 @@ html[lang="ar"] .hero__more{letter-spacing:.02em;font-size:.95rem}
   width:min(1440px,94%);margin-inline:auto;padding-bottom:2.2rem;
   display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;color:#fff;
 }
-.hero__socials{display:flex;gap:1.6rem}
-.hero__socials a{font-family:"Barlow Condensed",sans-serif;font-size:1.1rem;letter-spacing:.14em;opacity:.85;transition:.3s}
+.hero__socials{display:flex;gap:1.4rem;align-items:center}
+.hero__socials a{display:inline-flex;opacity:.88;transition:.3s}
 .hero__socials a:hover{opacity:1;color:var(--orange)}
 .hero__facts{display:flex;gap:3.2rem;text-align:start}
 .hero__facts span{display:flex;flex-direction:column;gap:.15rem}
