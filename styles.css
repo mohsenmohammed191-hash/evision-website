@@ -468,3 +468,25 @@ html,body{overflow-x:clip}
   .nav__links a{font-size:.85rem}
   html[lang="ar"] .nav__links a{font-size:1rem}
 }
+
+/* full fluidity: very small phones, landscape phones, very large screens */
+.display,.hero__title,.service__body h3,.package h3,.pv__next-title{overflow-wrap:break-word}
+@media (max-width:380px){
+  .container{width:90%}
+  .section{padding:4rem 0}
+  .service__body h3{font-size:1.55rem}
+  .package h3{font-size:1.45rem}
+  .stat__num{font-size:2rem}
+  .lang-toggle{padding:.5rem .75rem;font-size:.8rem}
+  .nav__logo img{height:36px}
+}
+@media (max-height:500px) and (orientation:landscape){
+  .hero{min-height:560px}
+  .hero__inner{padding:7.5rem 0 3.5rem}
+  .hero__title{font-size:clamp(2.4rem,9vh,4rem)}
+  .pv__hero{height:100svh}
+}
+@media (min-width:1800px){
+  .container{width:min(1400px,92%)}
+  body{font-size:17px}
+}
