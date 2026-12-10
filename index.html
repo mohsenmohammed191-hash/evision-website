@@ -8,24 +8,26 @@
   <link rel="icon" href="assets/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Baloo+Bhaijaan+2:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
   <!-- ===== Header ===== -->
   <header class="nav" id="top">
-    <div class="container nav__inner">
+    <div class="nav__inner">
       <a href="#top" class="nav__logo"><img src="assets/logo.png" alt="E-VISION Interior Designs" /></a>
       <nav class="nav__links" id="navLinks">
-        <a href="#portfolio" data-i18n="navPortfolio">Portfolio</a>
+        <a href="#work" data-i18n="navWork">Work</a>
+        <a href="#studio" data-i18n="navStudio">Studio</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#process" data-i18n="navProcess">Process</a>
         <a href="#packages" data-i18n="navPackages">Packages</a>
-        <a href="#services" data-i18n="navServices">How We Work</a>
-        <a href="#contact" class="btn btn--sm" data-i18n="navCta">Start Your Project</a>
+        <a href="#contact" class="nav__cta" data-i18n="navCta">Start Your Project</a>
       </nav>
       <div class="nav__actions">
         <button class="lang-toggle" id="langToggle" aria-label="Switch language">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.9 5.7 3.9 9S14.5 18.4 12 21c-2.5-2.6-3.9-5.7-3.9-9S9.5 5.6 12 3z"/></svg>
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.9 5.7 3.9 9S14.5 18.4 12 21c-2.5-2.6-3.9-5.7-3.9-9S9.5 5.6 12 3z"/></svg>
           <span id="langToggleLabel">عربي</span>
         </button>
         <button class="nav__toggle" id="navToggle" aria-label="Menu">☰</button>
@@ -36,72 +38,195 @@
   <!-- ===== Hero ===== -->
   <section class="hero">
     <div class="hero__media" id="heroMedia" aria-hidden="true"></div>
-    <div class="ripples" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-    <div class="container hero__inner">
-      <span class="pill intro" style="--d:.1s" data-i18n="heroPill">Limited-time offer</span>
-      <h1 class="intro" style="--d:.25s" data-i18n="heroTitle">Design Your Entire Home</h1>
-      <p class="hero__sub intro" style="--d:.4s" data-i18n="heroSub">Complete 3D interior design for every room — online in Egypt and the Gulf.</p>
-      <div class="hero__cta intro" style="--d:.55s">
-        <a href="#contact" class="btn" data-i18n="heroCta">Start Your Project</a>
-        <a href="#portfolio" class="btn btn--ghost" data-i18n="heroCtaGhost">See Our Work</a>
+    <div class="hero__inner">
+      <p class="eyebrow intro" style="--d:.1s" data-i18n="heroEyebrow">Interior Design Studio — Egypt · KSA · UAE</p>
+      <h1 class="hero__title intro" style="--d:.25s">
+        <span data-i18n="heroLine1">Design</span>
+        <em data-i18n="heroLine2">your entire</em>
+        <span data-i18n="heroLine3">Home</span>
+      </h1>
+      <p class="hero__sub intro" style="--d:.45s" data-i18n="heroSub">Complete 3D interior design for every room — crafted online, delivered anywhere in Egypt and the Gulf.</p>
+      <div class="hero__cta intro" style="--d:.6s">
+        <a href="#contact" class="btn btn--light" data-i18n="heroCta">Start Your Project</a>
+        <a href="#work" class="btn btn--line" data-i18n="heroCtaGhost">Explore Our Work</a>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true"><span></span></div>
+  </section>
+
+  <!-- ===== Studio / Manifesto ===== -->
+  <section class="section studio" id="studio">
+    <div class="container">
+      <p class="eyebrow eyebrow--dark" data-reveal data-i18n="studioEyebrow">The Studio</p>
+      <h2 class="display" data-reveal>
+        <span data-i18n="studioTitle1">Spaces that tell</span>
+        <em data-i18n="studioTitle2">your story</em>
+      </h2>
+      <div class="studio__cols">
+        <p data-reveal data-i18n="studioText1">E-VISION is an interior design studio working across Egypt, Saudi Arabia and the UAE. We design complete homes — villas, apartments and hotels — entirely online, from the first layout to the final photorealistic render of every room.</p>
+        <p data-reveal style="--d:.12s" data-i18n="studioText2">Every project begins with listening: how you live, what you love, and the character of the space itself. The result is interiors of quiet luxury — considered materials, composed light, and details that feel personal from the first moment.</p>
+      </div>
+      <div class="stats" data-reveal>
+        <div class="stat"><span class="stat__num">15</span><span class="stat__label" data-i18n="statDays">Days to full delivery</span></div>
+        <div class="stat"><span class="stat__num">3</span><span class="stat__label" data-i18n="statRevisions">Revision rounds included</span></div>
+        <div class="stat"><span class="stat__num">3</span><span class="stat__label" data-i18n="statMarkets">Markets — Egypt, KSA, UAE</span></div>
+        <div class="stat"><span class="stat__num">100%</span><span class="stat__label" data-i18n="statOnline">Online, wherever you are</span></div>
       </div>
     </div>
   </section>
 
-  <!-- ===== Portfolio ===== -->
-  <section class="section" id="portfolio">
+  <!-- ===== Selected Work ===== -->
+  <section class="section work" id="work">
     <div class="container">
-      <h2 data-reveal class="section__title" data-i18n="portfolioTitle">Our Work</h2>
-      <div class="filters" id="filters">
-        <button class="filter is-active" data-filter="all" data-i18n="filterAll">All</button>
-        <button class="filter" data-filter="residential" data-i18n="filterResidential">Residential</button>
-        <button class="filter" data-filter="commercial" data-i18n="filterCommercial">Commercial &amp; Hotels</button>
+      <div class="section__head">
+        <div>
+          <p class="eyebrow eyebrow--dark" data-reveal data-i18n="workEyebrow">Portfolio</p>
+          <h2 class="display" data-reveal>
+            <span data-i18n="workTitle1">Selected</span>
+            <em data-i18n="workTitle2">work</em>
+          </h2>
+        </div>
+        <div class="filters" id="filters" data-reveal>
+          <button class="filter is-active" data-filter="all" data-i18n="filterAll">All</button>
+          <button class="filter" data-filter="residential" data-i18n="filterResidential">Residential</button>
+          <button class="filter" data-filter="commercial" data-i18n="filterCommercial">Commercial &amp; Hotels</button>
+        </div>
       </div>
-      <div class="grid" id="portfolioGrid"></div>
+      <div class="work__grid" id="portfolioGrid"></div>
     </div>
   </section>
 
   <!-- ===== Services ===== -->
-  <section class="section section--alt" id="services">
+  <section class="section services" id="services">
     <div class="container">
-      <h2 data-reveal class="section__title" data-i18n="servicesTitle">How We Work</h2>
-      <div class="steps">
-        <div class="step" data-reveal style="--d:0.00s"><span class="step__icon">1</span><h3 data-i18n="step1Title">Send Us Your Plan</h3><p data-i18n="step1Text">Your apartment or villa floor plan, photos of the space, and the style you love.</p></div>
-        <div class="step" data-reveal style="--d:0.12s"><span class="step__icon">2</span><h3 data-i18n="step2Title">Layout &amp; Concept</h3><p data-i18n="step2Text">We prepare the furniture layout and the materials-and-colors board, and agree on them together.</p></div>
-        <div class="step" data-reveal style="--d:0.24s"><span class="step__icon">3</span><h3 data-i18n="step3Title">3D Design</h3><p data-i18n="step3Text">Photorealistic renders of every room from multiple angles.</p></div>
-        <div class="step" data-reveal style="--d:0.36s"><span class="step__icon">4</span><h3 data-i18n="step4Title">Revisions &amp; Delivery</h3><p data-i18n="step4Text">Revisions until it looks exactly right, delivered fully online.</p></div>
+      <p class="eyebrow eyebrow--dark" data-reveal data-i18n="servicesEyebrow">What We Do</p>
+      <h2 class="display" data-reveal>
+        <span data-i18n="servicesTitle1">Explore</span>
+        <em data-i18n="servicesTitle2">services</em>
+      </h2>
+
+      <div class="service" data-reveal>
+        <div class="service__media"><img src="assets/portfolio/living/01.jpg" alt="" loading="lazy" /></div>
+        <div class="service__body">
+          <span class="service__num">01</span>
+          <h3 data-i18n="srv1Title">Interior Design</h3>
+          <p data-i18n="srv1Text">Complete interior design for villas, apartments and hotels — every room composed as part of one coherent whole, and presented in photorealistic 3D from multiple angles.</p>
+        </div>
+      </div>
+
+      <div class="service service--flip" data-reveal>
+        <div class="service__media"><img src="assets/portfolio/lobby/01.jpg" alt="" loading="lazy" /></div>
+        <div class="service__body">
+          <span class="service__num">02</span>
+          <h3 data-i18n="srv2Title">Space Planning &amp; Layout</h3>
+          <p data-i18n="srv2Text">Furniture layouts studied against how you actually live — circulation, proportions and daily rituals — agreed with you before a single render is made.</p>
+        </div>
+      </div>
+
+      <div class="service" data-reveal>
+        <div class="service__media"><img src="assets/portfolio/master-bath/01.jpg" alt="" loading="lazy" /></div>
+        <div class="service__body">
+          <span class="service__num">03</span>
+          <h3 data-i18n="srv3Title">Materials, Colour &amp; Lighting</h3>
+          <p data-i18n="srv3Text">A curated palette of stone, timber, fabric and light for the whole home — mood boards you approve first, so every finish belongs together.</p>
+        </div>
+      </div>
+
+      <div class="service service--flip" data-reveal>
+        <div class="service__media"><img src="assets/portfolio/dressing/01.jpg" alt="" loading="lazy" /></div>
+        <div class="service__body">
+          <span class="service__num">04</span>
+          <h3 data-i18n="srv4Title">Bespoke Furniture &amp; Styling</h3>
+          <p data-i18n="srv4Text">Wardrobes, TV walls, kitchens and dressing rooms designed as bespoke joinery, finished with the styling details that make a space feel lived in.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Process ===== -->
+  <section class="section process" id="process">
+    <div class="container">
+      <p class="eyebrow eyebrow--dark" data-reveal data-i18n="processEyebrow">How We Work</p>
+      <h2 class="display" data-reveal>
+        <span data-i18n="processTitle1">A refined</span>
+        <em data-i18n="processTitle2">process</em>
+      </h2>
+      <div class="process__grid">
+        <div class="stage" data-reveal style="--d:0s">
+          <span class="stage__num">01</span>
+          <h3 data-i18n="stage1Title">Discovery</h3>
+          <p data-i18n="stage1Text">Every project begins with understanding. Send us your floor plan, photos of the space and the style you love — we listen deeply before a single line is drawn.</p>
+        </div>
+        <div class="stage" data-reveal style="--d:.12s">
+          <span class="stage__num">02</span>
+          <h3 data-i18n="stage2Title">Concept</h3>
+          <p data-i18n="stage2Text">We translate your vision into layout and atmosphere: furniture planning and a materials-and-colours board, refined with you until it feels right.</p>
+        </div>
+        <div class="stage" data-reveal style="--d:.24s">
+          <span class="stage__num">03</span>
+          <h3 data-i18n="stage3Title">Design</h3>
+          <p data-i18n="stage3Text">The vision becomes tangible — photorealistic 3D renders of every room from multiple angles, with every finish, fabric and light considered.</p>
+        </div>
+        <div class="stage" data-reveal style="--d:.36s">
+          <span class="stage__num">04</span>
+          <h3 data-i18n="stage4Title">Delivery</h3>
+          <p data-i18n="stage4Text">Three revision rounds, then full online delivery within 15 days of approving the mood board — a home ready to be built, exactly as you saw it.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ===== Packages ===== -->
-  <section class="section" id="packages">
+  <section class="section packages" id="packages">
     <div class="container">
-      <h2 data-reveal class="section__title" data-i18n="packagesTitle">Design Packages</h2>
-      <div class="steps">
-        <div class="step" data-reveal style="--d:0.00s">
+      <p class="eyebrow eyebrow--dark" data-reveal data-i18n="packagesEyebrow">Packages</p>
+      <h2 class="display" data-reveal>
+        <span data-i18n="packagesTitle1">Design</span>
+        <em data-i18n="packagesTitle2">packages</em>
+      </h2>
+      <div class="packages__grid">
+        <div class="package" data-reveal>
           <h3 data-i18n="pkgAptTitle">Apartment Package</h3>
           <p data-i18n="pkgAptText">Complete interior design for your apartment, every room included — 3D design, materials, colors and lighting selection, delivered fully online.</p>
+          <a href="#contact" class="text-link" data-i18n="pkgCta">Request a quote</a>
         </div>
-        <div class="step" data-reveal style="--d:0.12s">
+        <div class="package" data-reveal style="--d:.12s">
           <h3 data-i18n="pkgVillaTitle">Villa Package</h3>
           <p data-i18n="pkgVillaText">Complete interior design for your villa's interior spaces — photorealistic 3D design with one consistent material palette from the entrance to the last room.</p>
+          <a href="#contact" class="text-link" data-i18n="pkgCta">Request a quote</a>
         </div>
       </div>
-      <p class="muted" data-reveal style="text-align:center;margin-top:1.2rem" data-i18n="packagesNote">Pricing is set after reviewing your plan. Message us and we'll send you a quote.</p>
+      <p class="packages__note" data-reveal data-i18n="packagesNote">Pricing is set after reviewing your plan. Message us and we'll send you a quote.</p>
     </div>
   </section>
 
-  <!-- ===== Contact / Lead form ===== -->
-  <section class="section section--alt" id="contact">
-    <div class="container contact">
-      <div>
-        <h2 data-reveal class="section__title section__title--start" data-i18n="contactTitle">Start Your Project</h2>
-        <p class="muted" data-i18n="contactSub">Leave your details and we'll get back to you within 24 hours.</p>
-        <ul class="contact__list">
+  <!-- ===== CTA band ===== -->
+  <section class="cta-band">
+    <div class="cta-band__media" aria-hidden="true"></div>
+    <div class="container cta-band__inner">
+      <h2 class="display display--light" data-reveal>
+        <span data-i18n="ctaTitle1">Start your</span>
+        <em data-i18n="ctaTitle2">creative journey</em>
+      </h2>
+      <a href="#contact" class="btn btn--light" data-reveal data-i18n="ctaBtn">Start Your Project</a>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section contact" id="contact">
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <p class="eyebrow eyebrow--dark" data-reveal data-i18n="contactEyebrow">Contact</p>
+        <h2 class="display" data-reveal>
+          <span data-i18n="contactTitle1">Tell us about</span>
+          <em data-i18n="contactTitle2">your project</em>
+        </h2>
+        <p class="contact__sub" data-reveal data-i18n="contactSub">Leave your details and we'll get back to you within 24 hours.</p>
+        <ul class="contact__list" data-reveal>
           <li data-i18n="contactLi1">Available online in Egypt and the Gulf</li>
           <li data-i18n="contactLi2">3D design for every room</li>
           <li><a id="igLink" target="_blank" rel="noopener" dir="ltr">@evisiondesign.studio</a></li>
+          <li><a id="waLink" target="_blank" rel="noopener" dir="ltr">+20 102 504 8784</a></li>
         </ul>
       </div>
 
@@ -123,21 +248,52 @@
         <label class="field"><span data-i18n="formDetails">Additional Details</span><textarea name="message" rows="3" id="formMessage" placeholder="Number of rooms, the style you love, your execution timeline..."></textarea></label>
         <input type="hidden" name="estimate" id="formEstimate" value="" />
         <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" />
-        <button class="btn btn--block" type="submit" id="submitBtn" data-i18n="formSubmit">Send Request</button>
+        <button class="btn btn--dark btn--block" type="submit" id="submitBtn" data-i18n="formSubmit">Send Request</button>
         <p class="form__msg" id="formMsg" role="status"></p>
       </form>
     </div>
   </section>
 
+  <!-- ===== Footer ===== -->
   <footer class="footer">
-    <div class="container footer__inner">
-      <img src="assets/logo.png" alt="E-VISION" />
-      <p>© <span id="year"></span> E-VISION Interior Designs</p>
+    <div class="container">
+      <div class="footer__top">
+        <img src="assets/logo.png" alt="E-VISION Interior Designs" class="footer__logo" />
+        <nav class="footer__nav">
+          <a href="#work" data-i18n="navWork">Work</a>
+          <a href="#studio" data-i18n="navStudio">Studio</a>
+          <a href="#services" data-i18n="navServices">Services</a>
+          <a href="#process" data-i18n="navProcess">Process</a>
+          <a href="#contact" data-i18n="navCta">Start Your Project</a>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span id="year"></span> E-VISION Interior Designs</p>
+        <p data-i18n="footerMarkets">Egypt · Saudi Arabia · UAE</p>
+      </div>
     </div>
   </footer>
 
+  <!-- ===== Project story overlay ===== -->
+  <div class="project-view" id="projectView" aria-hidden="true">
+    <button class="pv__close" id="pvClose" aria-label="Close">×</button>
+    <div class="pv__scroll" id="pvScroll">
+      <div class="pv__hero"><img id="pvHeroImg" alt="" /></div>
+      <div class="container pv__body">
+        <p class="eyebrow eyebrow--dark" id="pvLocation"></p>
+        <h2 class="display" id="pvTitle"></h2>
+        <p class="pv__desc" id="pvDesc"></p>
+        <div class="pv__gallery" id="pvGallery"></div>
+        <div class="pv__next">
+          <span data-i18n="pvNext">Next Project</span>
+          <button id="pvNextBtn" class="pv__next-title"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="WhatsApp">
-    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.5.7 4.8 2 6.8L3 29l6.8-2.2c1.9 1 4 1.6 6.2 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.1c-2 0-3.9-.6-5.6-1.6l-.4-.2-4 1.3 1.3-3.9-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.7S21.9 26.1 16 26.1zm5.9-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+    <svg viewBox="0 0 32 32" width="27" height="27" fill="currentColor"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.5.7 4.8 2 6.8L3 29l6.8-2.2c1.9 1 4 1.6 6.2 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.1c-2 0-3.9-.6-5.6-1.6l-.4-.2-4 1.3 1.3-3.9-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.7S21.9 26.1 16 26.1zm5.9-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
   </a>
 
   <script src="config.js"></script>
