@@ -386,3 +386,85 @@ body.pv-open{overflow:hidden}
   [data-reveal],.intro{opacity:1!important;transform:none!important}
   .project-card:nth-child(even)[data-reveal].is-visible{transform:translateY(5rem)!important}
 }
+
+/* =========================================================
+   Responsive polish — proportions audit (2026-12-10)
+   ========================================================= */
+html,body{overflow-x:clip}
+
+/* tablet / small laptop: keep the full nav from crowding */
+@media (max-width:1100px){
+  .nav__links{gap:1.5rem}
+  .nav__links a{font-size:.68rem;letter-spacing:.2em}
+  .nav__links .nav__cta{padding:.55rem 1.1rem}
+  .work__grid{gap:4rem 2.5rem}
+  .service{gap:3rem}
+}
+@media (max-width:1020px){
+  .project-card:nth-child(even){transform:translateY(3rem)}
+  .project-card:nth-child(even)[data-reveal]{transform:translateY(calc(3rem + 44px))}
+  .project-card:nth-child(even)[data-reveal].is-visible{transform:translateY(3rem)}
+  .work__grid{padding-bottom:3rem}
+}
+
+/* phones */
+@media (max-width:860px){
+  .nav__inner{height:72px;width:92%}
+  .nav.is-scrolled .nav__inner{height:62px}
+  .nav__logo img{height:42px}
+  .nav.is-scrolled .nav__logo img{height:36px}
+  .nav__toggle{
+    display:grid;place-items:center;width:44px;height:44px;border-radius:50%;
+    border:1px solid var(--line-light);background:rgba(38,38,38,.35);
+    color:var(--cream);font-size:1.25rem;line-height:1;
+  }
+  .lang-toggle{padding:.55rem .9rem}
+  .hero__inner{padding:8.5rem 0 4.5rem}
+  .hero__title{font-size:clamp(2.7rem,13.5vw,4.2rem)}
+  html[lang="ar"] .hero__title{font-size:clamp(2.4rem,11.5vw,3.6rem)}
+  .eyebrow{font-size:.64rem;letter-spacing:.24em;line-height:1.9}
+  html[lang="ar"] .eyebrow{font-size:.82rem}
+  .hero__sub{font-size:1rem;margin-top:1.5rem}
+  .hero__cta{margin-top:2rem;gap:.8rem}
+  .hero__scroll{display:none}
+  .section{padding:4.8rem 0}
+  .display{font-size:clamp(2.05rem,9vw,3rem)}
+  .section__head{margin-bottom:2.6rem}
+  .filters{gap:1.5rem}
+  .filter{font-size:.7rem;letter-spacing:.18em}
+  .work__grid{gap:3rem}
+  .project-card__media img,
+  .project-card:nth-child(4n+1) .project-card__media img,
+  .project-card:nth-child(4n) .project-card__media img{aspect-ratio:4/3.4}
+  .project-card__info{flex-wrap:wrap;gap:.2rem 1rem;padding-top:1.1rem}
+  .project-card__info h3{font-size:1.12rem;letter-spacing:.08em}
+  html[lang="ar"] .project-card__info h3{font-size:1.3rem}
+  .project-card__info p{white-space:normal;font-size:.74rem}
+  .project-card__view{opacity:1;transform:none}
+  .service__media img{aspect-ratio:4/3}
+  .stats{gap:2.2rem 1.5rem;margin-top:3.5rem;padding-top:2.4rem}
+  .stat__num{font-size:2.3rem}
+  .stat__label{font-size:.66rem;letter-spacing:.18em}
+  html[lang="ar"] .stat__label{font-size:.85rem}
+  .studio__cols{margin-top:2.4rem}
+  .process__grid{margin-top:3rem;gap:2.4rem}
+  .packages__grid{margin-top:3rem}
+  .cta-band{padding:6rem 0}
+  .pv__hero{height:58svh}
+  .pv__body{padding:3.5rem 0 4.5rem}
+  .pv__desc{font-size:1.05rem;margin-top:1.6rem}
+  .pv__gallery{gap:1.4rem;margin-top:3rem}
+  .pv__gallery figure:first-child img{aspect-ratio:4/3}
+  .pv__next{margin-top:4rem;padding-top:2.6rem}
+  .pv__close{width:48px;height:48px;top:1rem;inset-inline-end:1rem}
+  .wa-float{width:52px;height:52px;bottom:18px;inset-inline-end:18px}
+  .footer{padding:4rem 0 2rem}
+  .footer__logo{height:60px}
+}
+@media (max-width:480px){
+  .hero__cta .btn{flex:1 1 100%;padding:1rem 1.2rem}
+  .btn{letter-spacing:.16em}
+  .stats{grid-template-columns:1fr 1fr}
+  .nav__links a{font-size:.85rem}
+  html[lang="ar"] .nav__links a{font-size:1rem}
+}
